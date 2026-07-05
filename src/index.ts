@@ -44,6 +44,7 @@ function handleSubscription(url: URL): Response {
     return response(yaml, "text/yaml; charset=utf-8", {
       headers: {
         "Content-Disposition": 'inline; filename="config.yaml"',
+        "Profile-Title": "base64:6IqC54K56K6i6ZiF",
       },
     });
   } catch (error) {

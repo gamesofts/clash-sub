@@ -94,6 +94,9 @@ describe("Worker routes", () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get("content-type")).toContain("text/yaml");
+    expect(response.headers.get("profile-title")).toBe(
+      "base64:6IqC54K56K6i6ZiF",
+    );
     expect(parse(await response.text())["proxy-groups"][0]).toMatchObject({
       name: "PROXY",
       type: "select",

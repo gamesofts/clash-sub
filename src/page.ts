@@ -84,9 +84,9 @@ textarea {
 }
 
 .shell {
-  width: min(1080px, calc(100% - 48px));
+  width: min(900px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 50px 0 42px;
+  padding: 24px 0 20px;
   flex: 1;
 }
 
@@ -94,13 +94,13 @@ textarea {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  gap: 16px;
-  margin-bottom: 34px;
+  gap: 12px;
+  margin-bottom: 20px;
 }
 
 .mark {
-  width: 46px;
-  height: 46px;
+  width: 38px;
+  height: 38px;
   color: var(--accent);
   stroke: currentColor;
   stroke-width: 3.2;
@@ -111,24 +111,24 @@ textarea {
 
 h1 {
   margin: 0;
-  font-size: clamp(32px, 4vw, 48px);
+  font-size: clamp(28px, 3vw, 38px);
   line-height: 1.08;
   letter-spacing: -0.035em;
   font-weight: 750;
 }
 
 .header p {
-  margin: 12px 0 0;
+  margin: 4px 0 0;
   color: var(--muted);
-  font-size: 18px;
+  font-size: 14px;
   line-height: 1.5;
   text-align: center;
 }
 
 label {
   display: block;
-  margin-bottom: 12px;
-  font-size: 17px;
+  margin-bottom: 8px;
+  font-size: 15px;
   line-height: 1.4;
   font-weight: 700;
 }
@@ -146,9 +146,9 @@ input {
 
 textarea {
   display: block;
-  min-height: 270px;
+  min-height: 180px;
   resize: vertical;
-  padding: 18px;
+  padding: 14px;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 15px;
   line-height: 1.65;
@@ -168,26 +168,26 @@ input:focus {
 .helper,
 .error,
 .status {
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .helper {
-  margin: 14px 0 20px;
+  margin: 8px 0 12px;
   color: var(--muted);
 }
 
 .error {
-  margin: -8px 0 16px;
+  margin: -4px 0 12px;
   color: var(--danger);
   font-weight: 600;
 }
 
 button {
-  min-height: 56px;
+  min-height: 44px;
   border-radius: 10px;
   border: 1px solid transparent;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1;
   font-weight: 700;
   cursor: pointer;
@@ -210,19 +210,19 @@ button:focus-visible {
 }
 
 .result {
-  margin-top: 34px;
+  margin-top: 20px;
 }
 
 .result-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 110px;
-  gap: 12px;
+  grid-template-columns: minmax(0, 1fr) 88px;
+  gap: 10px;
 }
 
 .result-row input {
-  min-height: 56px;
-  padding: 0 14px;
-  font-size: 14px;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 13px;
 }
 
 .secondary {
@@ -242,16 +242,16 @@ button:focus-visible {
 }
 
 .status {
-  min-height: 23px;
-  margin: 7px 0 0;
+  min-height: 20px;
+  margin: 4px 0 0;
   color: var(--muted);
 }
 
 footer {
-  padding: 22px 24px 28px;
+  padding: 14px 24px 16px;
   color: var(--muted);
   border-top: 1px solid #e8ebf0;
-  font-size: 14px;
+  font-size: 12px;
   line-height: 1.5;
   text-align: center;
 }
@@ -259,53 +259,53 @@ footer {
 @media (max-width: 640px) {
   .shell {
     width: min(100% - 32px, 520px);
-    padding: 44px 0 32px;
+    padding: 24px 0 20px;
   }
 
   .header {
     justify-content: flex-start;
-    gap: 11px;
-    margin-bottom: 36px;
+    gap: 9px;
+    margin-bottom: 24px;
   }
 
   .mark {
-    width: 40px;
-    height: 40px;
+    width: 34px;
+    height: 34px;
   }
 
   h1 {
-    font-size: clamp(27px, 8.2vw, 36px);
+    font-size: clamp(25px, 7.4vw, 32px);
     white-space: nowrap;
   }
 
   .header p {
-    margin-top: 8px;
-    font-size: 15px;
+    margin-top: 4px;
+    font-size: 13px;
     text-align: left;
   }
 
   textarea {
-    min-height: 300px;
-    padding: 15px;
-    font-size: 14px;
+    min-height: 220px;
+    padding: 13px;
+    font-size: 13px;
   }
 
   .helper {
-    margin-bottom: 18px;
+    margin-bottom: 12px;
   }
 
   .result {
-    margin-top: 30px;
+    margin-top: 20px;
   }
 
   .result-row {
-    grid-template-columns: minmax(0, 1fr) 78px;
-    gap: 9px;
+    grid-template-columns: minmax(0, 1fr) 72px;
+    gap: 8px;
   }
 
   button,
   .result-row input {
-    min-height: 50px;
+    min-height: 44px;
   }
 
   footer {
