@@ -20,9 +20,10 @@ dns:
     'geosite:cn': system
 proxies: []
 rules:
-  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT,no-track
   - GEOSITE,private,DIRECT
   - GEOSITE,cn,DIRECT
+  - GEOSITE,geolocation-!cn@cn,DIRECT
   - GEOSITE,geolocation-!cn,PROXY
   - GEOIP,private,DIRECT,no-resolve
   - GEOIP,cn,DIRECT
