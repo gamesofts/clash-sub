@@ -1,4 +1,4 @@
-# vless-sub
+# clash-sub
 
 一个无状态的 Cloudflare Worker：把常见单节点 URI 转换为基于
 [`template.yaml`](./template.yaml) 的 Mihomo（Clash.Meta）订阅。
