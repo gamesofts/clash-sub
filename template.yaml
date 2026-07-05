@@ -1,0 +1,29 @@
+mode: rule
+log-level: silent
+ipv6: false
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-filter:
+    - "time.*.*"
+    - "time.*.*.*"
+    - "ntp.*.*"
+    - "ntp.*.*.*"
+    - "+.ntp.org"
+  nameserver:
+    - tcp://1.1.1.1#PROXY
+    - tcp://1.0.0.1#PROXY
+  proxy-server-nameserver:
+    - system
+  nameserver-policy:
+    'geosite:private': system
+    'geosite:cn': system
+proxies: []
+rules:
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+  - GEOSITE,private,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOSITE,geolocation-!cn,PROXY
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOIP,cn,DIRECT
+  - MATCH,PROXY
