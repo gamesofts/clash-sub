@@ -43,7 +43,8 @@ function handleSubscription(url: URL): Response {
     const yaml = generateSubscription(source);
     return response(yaml, "text/yaml; charset=utf-8", {
       headers: {
-        "Content-Disposition": 'inline; filename="config.yaml"',
+        "Content-Disposition":
+          "inline; filename=\"node-subscription.yaml\"; filename*=UTF-8''%E8%8A%82%E7%82%B9%E8%AE%A2%E9%98%85.yaml",
         "Profile-Title": "base64:6IqC54K56K6i6ZiF",
       },
     });

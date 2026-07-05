@@ -94,6 +94,9 @@ describe("Worker routes", () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get("content-type")).toContain("text/yaml");
+    expect(response.headers.get("content-disposition")).toBe(
+      "inline; filename=\"node-subscription.yaml\"; filename*=UTF-8''%E8%8A%82%E7%82%B9%E8%AE%A2%E9%98%85.yaml",
+    );
     expect(response.headers.get("profile-title")).toBe(
       "base64:6IqC54K56K6i6ZiF",
     );
