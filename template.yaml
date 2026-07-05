@@ -18,12 +18,17 @@ dns:
   nameserver-policy:
     'geosite:private': system
     'geosite:cn': system
+    'geosite:apple@cn': system
+    'geosite:microsoft@cn': system
+    'geosite:category-games@cn': system
 proxies: []
 rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT,no-track
   - GEOSITE,private,DIRECT
   - GEOSITE,cn,DIRECT
-  - GEOSITE,geolocation-!cn@cn,DIRECT
+  - GEOSITE,apple@cn,DIRECT
+  - GEOSITE,microsoft@cn,DIRECT
+  - GEOSITE,category-games@cn,DIRECT
   - GEOSITE,geolocation-!cn,PROXY
   - GEOIP,private,DIRECT,no-resolve
   - GEOIP,cn,DIRECT
