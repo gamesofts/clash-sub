@@ -1,15 +1,8 @@
 mode: rule
 log-level: silent
-ipv6: false
 dns:
   enable: true
   enhanced-mode: fake-ip
-  fake-ip-filter:
-    - "time.*.*"
-    - "time.*.*.*"
-    - "ntp.*.*"
-    - "ntp.*.*.*"
-    - "+.ntp.org"
   nameserver:
     - tcp://1.1.1.1#PROXY
     - tcp://1.0.0.1#PROXY
@@ -20,14 +13,14 @@ dns:
     "geosite:cn": system
     "geosite:apple@cn": system
     "geosite:microsoft@cn": system
-    "geosite:category-games@cn": system
+    "geosite:category-cas@cn": system
 proxies: []
 rules:
   - GEOSITE,private,DIRECT
   - GEOSITE,cn,DIRECT
   - GEOSITE,apple@cn,DIRECT
   - GEOSITE,microsoft@cn,DIRECT
-  - GEOSITE,category-games@cn,DIRECT
+  - GEOSITE,category-cas@cn,DIRECT
   - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,geolocation-!cn)),REJECT,no-track
   - GEOSITE,geolocation-!cn,PROXY
   - GEOIP,private,DIRECT,no-resolve
