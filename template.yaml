@@ -10,21 +10,17 @@ dns:
     - system
   nameserver-policy:
     "geosite:private": system
+    "geosite:category-ntp": system
     "geosite:cn": system
     "geosite:apple@cn": system
-    "geosite:microsoft@cn": system
-    "geosite:category-cas@cn": system
-    "geosite:category-games@cn": system
 proxies: []
 rules:
   - GEOSITE,private,DIRECT
+  - GEOSITE,category-ntp,DIRECT
   - GEOSITE,cn,DIRECT
   - GEOSITE,apple@cn,DIRECT
-  - GEOSITE,microsoft@cn,DIRECT
-  - GEOSITE,category-cas@cn,DIRECT
-  - GEOSITE,category-games@cn,DIRECT
-  - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,geolocation-!cn)),REJECT,no-track
-  - GEOSITE,geolocation-!cn,PROXY
+  - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,gfw)),REJECT,no-track
+  - GEOSITE,gfw,PROXY
   - GEOIP,private,DIRECT,no-resolve
   - GEOIP,cn,DIRECT
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT,no-track
