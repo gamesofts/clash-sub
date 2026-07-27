@@ -19,9 +19,9 @@ rules:
   - GEOSITE,category-ntp,DIRECT
   - GEOSITE,cn,DIRECT
   - GEOSITE,apple@cn,DIRECT
-  - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,gfw)),REJECT,no-track
+  - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,gfw)),REJECT
   - GEOSITE,gfw,PROXY
   - GEOIP,private,DIRECT,no-resolve
   - GEOIP,cn,DIRECT
-  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT,no-track
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
   - MATCH,PROXY
